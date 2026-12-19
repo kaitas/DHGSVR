@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>このサイトは引っ越しました</title>
+  <meta name="robots" content="noindex" />
+  <script>
+    // kaitas.github.io/DHGSVR/<path> → akihiko.shirai.as/dhgs/vr/<path>
+    var p = location.pathname.replace(/^\/DHGSVR\/?/, "").replace(/^DHGSVR25\//, "25/").replace(/^DHGSVR26\//, "26/");
+    location.replace("https://akihiko.shirai.as/dhgs/" + (p ? "vr/" + p : "") + location.search + location.hash);
+  </script>
+</head>
+<body>
+  <p>このサイトは引っ越しました。新しい場所: <a href="https://akihiko.shirai.as/dhgs/">https://akihiko.shirai.as/dhgs/</a></p>
+</body>
+</html>
